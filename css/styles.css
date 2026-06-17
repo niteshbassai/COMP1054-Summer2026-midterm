@@ -173,6 +173,34 @@ section {
 .contact-form input,
 .contact-form textarea {
   /* 10. Apply visual styles based on the form mockup provided (4 marks) */
+  width: 100%;
+  display: block;
+  padding: 1.2rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background-color: white;
+  color: #222;
+  font-family: 'Poppins', Arial, sans-serif;
+  font-size: 1.5rem;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-form textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #e63946;
+  box-shadow: 0 0 0 3px rgba(230, 57, 70, 0.15);
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #777;
 }
 
 .contact-form button {
@@ -183,5 +211,14 @@ section {
   border-radius: 4px;
   font-weight: bold;
   cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
 }
 
+.contact-form button:hover {
+  background-color: #c92f3c;
+  transform: translateY(-2px);
+}
+
+.contact-form button:active {
+  transform: translateY(0);
+}
