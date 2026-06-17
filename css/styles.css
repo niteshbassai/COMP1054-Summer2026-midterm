@@ -19,11 +19,18 @@ body {
   color: #222;
   line-height: 1.6;
   background-color: #ffffff;
+  padding-top: 6rem;
 }
 
 /* Navigation */
 nav {
   /* 3. Make the nav bar stay fixed at the top when scrolling (2 marks) */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+
   background: white;
   display: flex;
   justify-content: space-between;
@@ -34,7 +41,8 @@ nav {
 
 nav .logo {
   font-weight: 700;
-  font-size: 1.5rem;
+  font-size: 1.8rem;
+  color: #1f2937;
 }
 
 nav ul {
@@ -44,7 +52,30 @@ nav ul {
 }
 
 /* 4. Style the navigation links: spacing, appearance, and various link states (2 marks) */
+nav a {
+  text-decoration: none;
+  color: #1f2937;
+  font-size: 1.5rem;
+  font-weight: 500;
+  padding: 0.5rem 0.8rem;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
 
+nav a:link,
+nav a:visited {
+  color: #1f2937;
+}
+
+nav a:hover {
+  color: #e63946;
+  background-color: #f8f8f8;
+}
+
+nav a:active {
+  color: white;
+  background-color: #e63946;
+}
 
 /* Hero Section */
 .hero {
